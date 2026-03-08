@@ -1,0 +1,21 @@
+[package]
+name    = "tunaos-kernel"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name              = "tunaos-kernel"
+path              = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+panic         = "abort"
+opt-level     = 2
+lto           = true
+codegen-units = 1
+debug         = false
+strip         = "none"
+
+[profile.dev]
+panic = "abort"

@@ -1,0 +1,9 @@
+user/target
+user/.cargo
+kernel/target
+kernel/.cargo
+/build
+*.bin
+*.iso
+*.elf
+*.log
